@@ -1,0 +1,7 @@
+[Bb]in/
+[Oo]bj/
+TestResults/
+/artifacts/installer/
+.vs/
+*.user
+*.suo

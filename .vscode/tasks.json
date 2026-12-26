@@ -1,0 +1,20 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Deploy PtcgBuddy to Pokémon TCG Live",
+			"type": "process",
+			"command": "pwsh.exe",
+			"args": [
+				"-NoProfile",
+				"-File",
+				"${workspaceFolder}\\.vscode\\deploy.ps1",
+				"-GameRoot",
+				"${env:USERPROFILE}\\The Pokémon Company International\\Pokémon Trading Card Game Live"
+			],
+			"problemMatcher": [
+				"$msCompile"
+			]
+		}
+	]
+}

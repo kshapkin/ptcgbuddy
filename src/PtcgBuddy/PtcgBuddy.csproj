@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="UnityEngine.Modules" Version="6000.3.5" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup Condition="Exists('$(USERPROFILE)\The Pokémon Company International\Pokémon Trading Card Game Live\Pokemon TCG Live_Data\Managed\TPCI.RainierClient.dll')">
+    <Reference Include="TPCI.RainierClient">
+      <HintPath>$(USERPROFILE)\The Pokémon Company International\Pokémon Trading Card Game Live\Pokemon TCG Live_Data\Managed\TPCI.RainierClient.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MatchLogic;RainierClientSDK;SharedLogicUtils;TPCI.Shared.Singletons;TPCICollections">
+      <HintPath>$(USERPROFILE)\The Pokémon Company International\Pokémon Trading Card Game Live\Pokemon TCG Live_Data\Managed\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
